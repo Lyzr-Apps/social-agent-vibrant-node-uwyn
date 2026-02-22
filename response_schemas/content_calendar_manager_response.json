@@ -1,0 +1,72 @@
+{
+  "agent_name": "Content Calendar Manager",
+  "agent_id": "699afd3aa21e9c3abb6669a3",
+  "description": "Coordinates the three platform sub-agents, distributes brand context and topic inputs, aggregates all generated posts into a unified 7-day content calendar organized by day and platform",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "week_start": "string",
+    "calendar": [
+      {
+        "day": "string",
+        "linkedin": {
+          "caption": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "character_count": "number"
+        },
+        "twitter": {
+          "caption": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "character_count": "number"
+        },
+        "instagram": {
+          "caption": "string",
+          "hashtags": [
+            "string"
+          ],
+          "posting_time": "string",
+          "character_count": "number"
+        }
+      }
+    ]
+  },
+  "example_response": {
+    "week_start": "sample string",
+    "calendar": [
+      {
+        "day": "sample string",
+        "linkedin": {
+          "caption": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "character_count": 0
+        },
+        "twitter": {
+          "caption": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "character_count": 0
+        },
+        "instagram": {
+          "caption": "sample string",
+          "hashtags": [
+            "sample string"
+          ],
+          "posting_time": "sample string",
+          "character_count": 0
+        }
+      }
+    ]
+  }
+}

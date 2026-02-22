@@ -1,0 +1,32 @@
+{
+  "agent_name": "LinkedIn Content Agent",
+  "agent_id": "699afd2709a8b146990501b9",
+  "description": "Generates 7 LinkedIn posts with professional tone, long-form captions (up to 3000 chars), industry-relevant hashtags (3-5), and optimal B2B posting times (Tues-Thurs mornings)",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "platform": "string",
+    "posts": [
+      {
+        "day": "string",
+        "caption": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "character_count": "number"
+      }
+    ]
+  },
+  "example_response": {
+    "platform": "sample string",
+    "posts": [
+      {
+        "day": "sample string",
+        "caption": "sample string",
+        "hashtags": ["sample string"],
+        "posting_time": "sample string",
+        "character_count": 0
+      }
+    ]
+  }
+}

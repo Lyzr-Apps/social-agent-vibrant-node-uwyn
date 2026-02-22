@@ -1,0 +1,32 @@
+{
+  "agent_name": "Twitter Content Agent",
+  "agent_id": "699afd27a21e9c3abb66699d",
+  "description": "Generates 7 Twitter posts respecting 280-char limit, punchy conversational tone, trending/relevant hashtags (1-3), and optimal engagement windows across the week",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "platform": "string",
+    "posts": [
+      {
+        "day": "string",
+        "caption": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "character_count": "number"
+      }
+    ]
+  },
+  "example_response": {
+    "platform": "sample string",
+    "posts": [
+      {
+        "day": "sample string",
+        "caption": "sample string",
+        "hashtags": ["sample string"],
+        "posting_time": "sample string",
+        "character_count": 0
+      }
+    ]
+  }
+}

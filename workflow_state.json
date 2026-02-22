@@ -1,0 +1,48 @@
+{
+  "agents": {
+    "Content Calendar Manager": {
+      "agent_id": "699afd3aa21e9c3abb6669a3",
+      "node_id": "manager_agent",
+      "role": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "managed_agents": [
+        "699afd2709a8b146990501b9",
+        "699afd27a21e9c3abb66699d",
+        "699afd2892da22a75dd272a5"
+      ]
+    },
+    "LinkedIn Content Agent": {
+      "agent_id": "699afd2709a8b146990501b9",
+      "node_id": "linkedin_agent",
+      "role": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.75
+    },
+    "Twitter Content Agent": {
+      "agent_id": "699afd27a21e9c3abb66699d",
+      "node_id": "twitter_agent",
+      "role": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.75
+    },
+    "Instagram Content Agent": {
+      "agent_id": "699afd2892da22a75dd272a5",
+      "node_id": "instagram_agent",
+      "role": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.75
+    }
+  },
+  "primary_agent_id": "699afd3aa21e9c3abb6669a3",
+  "all_agent_ids": [
+    "699afd2709a8b146990501b9",
+    "699afd27a21e9c3abb66699d",
+    "699afd2892da22a75dd272a5",
+    "699afd3aa21e9c3abb6669a3"
+  ]
+}

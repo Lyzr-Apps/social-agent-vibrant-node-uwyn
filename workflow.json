@@ -1,0 +1,53 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Brand Context Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Content Calendar Manager",
+      "nodeCategory": "agent",
+      "agent_id": "699afd3aa21e9c3abb6669a3"
+    },
+    {
+      "id": "linkedin_agent",
+      "type": "Agent",
+      "label": "LinkedIn Content Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699afd2709a8b146990501b9"
+    },
+    {
+      "id": "twitter_agent",
+      "type": "Agent",
+      "label": "Twitter Content Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699afd27a21e9c3abb66699d"
+    },
+    {
+      "id": "instagram_agent",
+      "type": "Agent",
+      "label": "Instagram Content Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699afd2892da22a75dd272a5"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Weekly Calendar Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "linkedin_agent" },
+    { "source": "manager_agent", "target": "twitter_agent" },
+    { "source": "manager_agent", "target": "instagram_agent" },
+    { "source": "linkedin_agent", "target": "output_node" },
+    { "source": "twitter_agent", "target": "output_node" },
+    { "source": "instagram_agent", "target": "output_node" }
+  ]
+}
